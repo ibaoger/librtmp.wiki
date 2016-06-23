@@ -1,16 +1,19 @@
 Welcome to the librtmp wiki!
 
 ##Document
-librtmp 使用说明  
-librtmp usage  
+Please select your language.
+* [librtmp 使用说明](https://github.com/shishuo365/librtmp/wiki/doc_CN)
+* [librtmp usage](https://github.com/shishuo365/librtmp/wiki/doc_EN)
 
 ##Issues
-librtmp 问题列表  
-librtmp issues  
+Please select your language.
+* [librtmp 问题列表](https://github.com/shishuo365/librtmp/wiki/issue_CN)
+* [librtmp issues](https://github.com/shishuo365/librtmp/wiki/issue_EN)
 
 ##Compatibility
-librtmp 兼容性  
-librtmp compatibility  
+Please select your language.
+* [librtmp 兼容性](https://github.com/shishuo365/librtmp/wiki/compatibility_CN)  
+* [librtmp compatibility](https://github.com/shishuo365/librtmp/wiki/compatibility_EN)  
 
 
 by shishuo 2016.06

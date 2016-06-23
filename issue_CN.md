@@ -7,6 +7,6 @@
 
 ###待确认问题
 * 时间戳 roll over
-* URI长度限制
+* URL长度限制
 
 by shishuo 2016.06

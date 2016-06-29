@@ -6,6 +6,7 @@
 * 域名解析阻塞，源于TCP阻塞模式
 * ~~不兼容 IPv6~~ (v2.4.1)
 * 错误类型判断
+* POSIX socket signal SIGPIPE
 
 ###待确认问题
 * 时间戳 roll over

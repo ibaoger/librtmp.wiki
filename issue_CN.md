@@ -7,6 +7,7 @@
 * 错误类型判断
 * ~~POSIX socket signal SIGPIPE~~ (v2.4.4)
 * ~~移除SSL库依赖~~ (v2.4.3)
+* 参照RTMP v1.0进行标准化处理，一大波issue来袭
 
 ###待确认问题
 * 时间戳 roll over

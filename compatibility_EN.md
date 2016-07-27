@@ -1,4 +1,10 @@
 ##librtmp compatibility
 
+###Operating System Compatibility
 
-by shishuo 2016.06
+###RTMP Server Compatibility
+
+###RTMP CDN Compatibility
+
+
+by shihsuo 2016.06
